@@ -1,0 +1,15 @@
+# Default ignored files
+/shelf/
+/workspace.xml
+/compiler.xml
+/deploymentTargetSelector.xml
+/gradle.xml
+/kotlinc.xml
+/migrations.xml
+/misc.xml
+/runConfigurations.xml
+/vcs.xml
+/AndroidProjectSystem.xml
+/deviceManager.xml
+/doNotAskNotifications.xml
+markdown.xml
